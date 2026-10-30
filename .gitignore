@@ -1,0 +1,51 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Model weights and generated audio
+models/
+
+# Frontend dependencies and local test artifacts
+node_modules/
+web/node_modules/
+web/.vite/
+web/dist/
+.test/
+
+# Generated build output; run `npm run build` in web/ to recreate
+
+# Other Python environments
+venv/
+*.pyc
+
+# Environment files and credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+
+# Model weights and generated audio
+*.gguf
+*.onnx
+*.bin
+*.safetensors
+*.mlmodel
+*.mlpackage
+*.pt
+*.pth
+audio/
+recordings/
+samples/*.wav
+*.wav
+*.m4a
+*.mp3
+*.flac
+results/
+*.log
+
+# Editor and agent state
+.opencode/
+.idea/
+.vscode/
